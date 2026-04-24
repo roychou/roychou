@@ -1,4 +1,4 @@
-## Hi there 👋
+## Building with Claude and MCP. Previously: Apple, Endowus, founder.
 
 <!--
 **roychou/roychou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
